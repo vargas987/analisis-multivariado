@@ -1,0 +1,14 @@
+{
+  "name": "apple-products-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generador de informe Word para el proyecto apple_products",
+  "main": "generar_informe_afe_apple_products.js",
+  "scripts": {
+    "report": "node generar_informe_afe_apple_products.js"
+  },
+  "dependencies": {
+    "docx": "^9.5.1",
+    "image-size": "^1.2.1"
+  }
+}

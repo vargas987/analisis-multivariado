@@ -1,0 +1,22 @@
+﻿Variable,Tipo,Origen,Descripcion
+nombre_producto,Texto,Original,"Nombre completo del producto con modelo, color y almacenamiento"
+url_producto,Texto,Original,Enlace web del producto en Flipkart
+marca,Texto,Original,Marca del fabricante (Apple)
+codigo_producto,Texto,Original,Identificador único del producto en la plataforma
+precio_venta,Numérico,Original,Precio final de venta al público (en rupias indias)
+precio_lista,Numérico,Original,Precio de lista o precio sin descuento (en rupias indias)
+porcentaje_descuento,Numérico,Original,Porcentaje de reducción de precio respecto al precio de lista
+numero_calificaciones,Numérico,Original,Cantidad total de usuarios que calificaron el producto
+numero_resenas,Numérico,Original,Cantidad de usuarios que escribieron una reseña detallada
+calificacion_promedio,Numérico,Original,Puntuación promedio otorgada por los compradores (escala 1-5)
+memoria_ram_gb,Numérico,Derivada,Capacidad de memoria RAM del dispositivo (en GB)
+almacenamiento_gb,Numérico,Derivada,Capacidad de almacenamiento interno (en GB)
+familia_modelo,Categórico,Derivada,Línea comercial del modelo iPhone
+color_producto,Categórico,Derivada,Color del dispositivo
+segmento_precio,Categórico,Derivada,Segmento de mercado según precio: Economico / Medio / Premium
+generacion_iphone,Categórico,Derivada,Generación tecnológica del dispositivo
+indice_popularidad,Numérico,Derivada,Popularidad = numero_calificaciones × calificacion_promedio
+tasa_participacion_resenas,Numérico,Derivada,Proporción de compradores que dejaron reseña escrita
+ahorro_absoluto,Numérico,Derivada,Diferencia entre precio de lista y precio de venta (en rupias)
+indice_valor_calidad,Numérico,Derivada,Relación calidad-precio = (calificacion_promedio / precio_venta) × 10000
+tiene_descuento,Binario,Derivada,"1 si el producto tiene descuento activo, 0 si no tiene descuento"
